@@ -12,13 +12,15 @@
   }
   body { margin: 0; background: var(--bg); color: var(--text);
          font: 16px/1.7 -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+  section:lang(ja) { font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; }
+  section:lang(zh-Hant) { font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
   h1 { font-size: 1.6em; margin: 0 0 4px; color: var(--accent); }
   h2 { font-size: 1.15em; margin: 28px 0 8px; }
   p, li { color: var(--text); }
   .meta { color: var(--muted); margin: 0 0 16px; }
   .lang { margin: 8px 0 24px; }
-  .lang a { color: var(--accent); margin-right: 12px; }
+  .lang a { color: var(--accent); margin-right: 12px; white-space: nowrap; word-break: normal; }
   hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
   a { color: var(--accent); word-break: break-all; }
 </style>
@@ -30,7 +32,7 @@
 <section id="ko" lang="ko">
 <h1>칸트의 하루 개인정보처리방침</h1>
 <p class="meta">시행일: 2026년 12월 12일</p>
-<p class="lang"><a href="#ko">한국어</a><a href="#en">English</a></p>
+<p class="lang"><a href="#ko">한국어</a> <a href="#en">English</a> <a href="#ja">日本語</a> <a href="#es">Español</a> <a href="#zh-Hant">繁體中文</a> <a href="#vi">Tiếng Việt</a></p>
 
 <p>이 방침은 안드로이드 앱 <b>칸트의 하루</b>(영어 이름 Kant's Day, 이하 "앱")가 어떤 정보를 다루는지 설명합니다.
 앱에는 회원 가입이나 로그인이 없으며, 개발자는 사용자의 정보를 모으는 서버를 운영하지 않습니다.</p>
@@ -96,7 +98,8 @@ Google이 정보를 처리하는 방식은 아래 문서를 참고하세요.</p>
 개발자는 사용자의 정보를 따로 보관하지 않습니다. 광고와 관련해 Google이 처리하는 정보는 위 Google 문서에 따라 관리됩니다.</p>
 
 <h2>9. 방침의 변경</h2>
-<p>앱의 기능이 바뀌어 이 방침을 고치면 이 페이지에 게시하고 위의 시행일을 바꿉니다.</p>
+<p>앱의 기능이 바뀌어 이 방침을 고치면 이 페이지에 게시하고 위의 시행일을 바꿉니다.
+이 방침은 여러 언어로 제공되며, 번역본과 한국어판의 내용이 다르면 한국어판을 따릅니다.</p>
 
 <h2>10. 문의</h2>
 <p>개인정보에 관한 문의는 아래 이메일로 보내 주세요.<br>
@@ -109,7 +112,7 @@ Google이 정보를 처리하는 방식은 아래 문서를 참고하세요.</p>
 <section id="en" lang="en">
 <h1>Kant's Day Privacy Policy</h1>
 <p class="meta">Effective date: December 12, 2026</p>
-<p class="lang"><a href="#ko">한국어</a><a href="#en">English</a></p>
+<p class="lang"><a href="#ko">한국어</a> <a href="#en">English</a> <a href="#ja">日本語</a> <a href="#es">Español</a> <a href="#zh-Hant">繁體中文</a> <a href="#vi">Tiếng Việt</a></p>
 
 <p>This policy explains what information the Android app <b>Kant's Day</b> (Korean name 칸트의 하루, the "App") handles.
 The App has no sign-up or login, and the developer does not run any server that collects user information.</p>
@@ -131,7 +134,7 @@ The App has no sign-up or login, and the developer does not run any server that 
 </ul>
 
 <h2>3. Goal alerts</h2>
-<p>If you turn on "Alerts" for a goal, the App checks that day's pace on your phone about every 30 minutes and shows an alert when needed.
+<p>If you turn on "Get alerts" for a goal, the App checks that day's pace on your phone about every 30 minutes and shows an alert when needed.
 All checks happen on your phone, and alert contents are never sent to the developer or any other service.</p>
 
 <h2>4. Advertising (Google AdMob)</h2>
@@ -160,7 +163,7 @@ For how Google processes information, see:</p>
 <h2>6. Permissions the App uses</h2>
 <ul>
   <li><b>Internet and network state</b>: to load ads.</li>
-  <li><b>Notifications</b>: to show alerts for goals where you turned on "Alerts". The App asks for permission the first time you turn it on; all other features work even if you do not allow it.</li>
+  <li><b>Notifications</b>: to show alerts for goals where you turned on "Get alerts". The App asks for permission the first time you turn it on; all other features work even if you do not allow it.</li>
   <li><b>Advertising ID</b>: used by the ad SDK to show and measure ads (see section 4).</li>
   <li><b>Background work (wake lock and foreground service)</b>: used by Android's job scheduling (WorkManager) to check goal alerts even when the App is closed.</li>
 </ul>
@@ -175,10 +178,331 @@ Backup files you create can be deleted from wherever you saved them.
 The developer does not keep any of your information. Information processed by Google for advertising is handled according to the Google documents above.</p>
 
 <h2>9. Changes to this policy</h2>
-<p>If this policy changes because the App's features change, the updated policy will be posted on this page with a new effective date.</p>
+<p>If this policy changes because the App's features change, the updated policy will be posted on this page with a new effective date.
+This policy is provided in several languages; if a translation differs from the Korean version, the Korean version prevails.</p>
 
 <h2>10. Contact</h2>
 <p>For privacy questions, please contact:<br>
+Email: <a href="mailto:gammamansoft@gmail.com">gammamansoft@gmail.com</a></p>
+</section>
+
+<hr>
+
+<!-- ===================== 日本語 ===================== -->
+<section id="ja" lang="ja">
+<h1>Kant's Day プライバシーポリシー</h1>
+<p class="meta">施行日：2026年12月12日</p>
+<p class="lang"><a href="#ko">한국어</a> <a href="#en">English</a> <a href="#ja">日本語</a> <a href="#es">Español</a> <a href="#zh-Hant">繁體中文</a> <a href="#vi">Tiếng Việt</a></p>
+
+<p>このポリシーは、Androidアプリ <b>Kant's Day</b>（韓国語名 칸트의 하루、以下「本アプリ」）が扱う情報について説明します。
+本アプリには会員登録やログインはなく、開発者はユーザーの情報を集めるサーバーを運営していません。</p>
+
+<h2>1. 本アプリがスマホに保存する情報</h2>
+<ul>
+  <li>ユーザーが作った目標（名前、単位、目標の数、以上・以下の方向、リストの順番、通知を受け取るかどうか）</li>
+  <li>日ごとの記録（その日のカウントと、その日の目標の数）</li>
+  <li>アプリの設定（通知しない時間帯、目標ごとに今日通知を送ったかどうか）と広告に関する記録（リワード広告による「広告なしで使える時間」が終わる時刻）</li>
+</ul>
+<p>これらの情報は<b>ユーザーのスマホの中だけ</b>に保存され、開発者に送信されることはありません。本アプリを削除すると一緒に削除されます。</p>
+
+<h2>2. バックアップと復元</h2>
+<ul>
+  <li><b>バックアップファイル</b>：本アプリの「バックアップ / 復元」メニューでバックアップファイルを作成したり開いたりするとき、本アプリはAndroidのファイル選択画面で<b>ユーザーが自分で選んだ場所のファイルだけ</b>を読み書きします。
+    ファイルをGoogle ドライブなど他のサービスに保存するかどうかはユーザーが決め、その場合はそのサービスのプライバシーポリシーが適用されます。</li>
+  <li><b>Androidの自動バックアップ</b>：スマホでGoogleバックアップをオンにしている場合、Androidが本アプリの記録と設定をユーザーのGoogleアカウントのバックアップに一緒に保存し、スマホを買い替えたときに復元できるようにします。
+    このバックアップはAndroidとGoogleが管理しており、開発者はその内容を見ることができません。スマホの設定でオフにできます。</li>
+</ul>
+
+<h2>3. 目標の通知</h2>
+<p>ユーザーが目標の「通知を受け取る」をオンにすると、本アプリはスマホの中で約30分ごとにその日の進み具合を確認し、必要なときに通知を表示します。
+この確認はすべてスマホの中で行われ、通知の内容が開発者や他のサービスに送られることはありません。</p>
+
+<h2>4. 広告（Google AdMob）</h2>
+<p>本アプリは無料で提供されており、広告を表示するためにGoogleの広告サービス<b>AdMob</b>を使用しています。
+広告を表示し、その効果を測定する過程で、Googleが次のような情報を収集・処理することがあります。</p>
+<ul>
+  <li>広告ID（Androidの広告識別子）</li>
+  <li>端末の情報（機種、OSのバージョン、言語設定など）とIPアドレス（おおよその位置の推定に使われることがあります）</li>
+  <li>広告を見た記録やタップした記録などの広告の利用情報</li>
+</ul>
+<p>開発者はこうした個別の情報を受け取ったり保存したりすることはなく、AdMobが提供する集計された統計（広告の表示回数など）だけを確認します。
+目標や記録が広告サービスに送られることはありません。
+Googleによる情報の取り扱いについては、以下の文書をご覧ください。</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによる、パートナーのサイトやアプリから収集した情報の使用</a></li>
+</ul>
+
+<h2>5. 広告の同意と選択</h2>
+<ul>
+  <li>ヨーロッパなど法律で同意が必要な地域では、広告を表示する前に同意画面（Google UMP）を表示します。同意した内容は、本アプリの右上のメニュー（⋮）の「広告のプライバシー設定」からいつでも変更できます。</li>
+  <li>スマホの設定で広告IDをリセットまたは削除したり、パーソナライズド広告をオフにしたりできます（例：設定 &gt; Google &gt; 広告。メニュー名は端末によって異なる場合があります）。</li>
+  <li>インターネットに接続していないときは広告は表示されず、本アプリの記録機能はすべてインターネットなしで使えます。</li>
+</ul>
+
+<h2>6. 本アプリが使用する権限</h2>
+<ul>
+  <li><b>インターネット・ネットワークの状態</b>：広告を読み込むために使用します。</li>
+  <li><b>通知</b>：ユーザーが「通知を受け取る」をオンにした目標の通知を表示するために使用します。最初にオンにするときに許可を求め、許可しなくても本アプリの他の機能はそのまま使えます。</li>
+  <li><b>広告ID</b>：広告を表示・測定するために広告SDKが使用します（上記4）。</li>
+  <li><b>バックグラウンド処理（スリープ解除・フォアグラウンドサービス）</b>：本アプリを閉じていても目標の通知を確認できるよう、Androidの処理予約機能（WorkManager）が使用します。</li>
+</ul>
+<p>本アプリは位置情報、連絡先、カメラ、マイク、写真などにはアクセスしません。</p>
+
+<h2>7. 子ども</h2>
+<p>本アプリは13歳未満（国によって定められた年齢未満）の子どもを対象としておらず、子どもの情報を意図的に収集することはありません。</p>
+
+<h2>8. 情報の保管と削除</h2>
+<p>スマホに保存された情報は、本アプリの中で目標の削除やリセットによって消すことができ、本アプリを削除すればすべて消えます。
+ユーザーが作成したバックアップファイルは、ユーザーが保存した場所で直接削除できます。
+開発者はユーザーの情報を別に保管していません。広告に関してGoogleが処理する情報は、上記のGoogleの文書に従って管理されます。</p>
+
+<h2>9. ポリシーの変更</h2>
+<p>本アプリの機能が変わってこのポリシーを改訂する場合は、このページに掲載し、上記の施行日を更新します。
+このポリシーは複数の言語で提供しており、翻訳版と韓国語版の内容が異なる場合は韓国語版が優先されます。</p>
+
+<h2>10. お問い合わせ</h2>
+<p>個人情報に関するお問い合わせは、以下のメールアドレスまでお送りください。<br>
+メール：<a href="mailto:gammamansoft@gmail.com">gammamansoft@gmail.com</a></p>
+</section>
+
+<hr>
+
+<!-- ===================== Español ===================== -->
+<section id="es" lang="es">
+<h1>Política de privacidad de Kant's Day</h1>
+<p class="meta">Fecha de entrada en vigor: 12 de diciembre de 2026</p>
+<p class="lang"><a href="#ko">한국어</a> <a href="#en">English</a> <a href="#ja">日本語</a> <a href="#es">Español</a> <a href="#zh-Hant">繁體中文</a> <a href="#vi">Tiếng Việt</a></p>
+
+<p>Esta política explica qué información maneja la app de Android <b>Kant's Day</b> (nombre en coreano 칸트의 하루, la «App»).
+La App no tiene registro ni inicio de sesión, y el desarrollador no opera ningún servidor que recopile información de los usuarios.</p>
+
+<h2>1. Información que la App guarda en tu teléfono</h2>
+<ul>
+  <li>Las metas que creas (nombre, unidad, cifra objetivo, dirección «o más» / «o menos», orden en la lista y si los avisos están activados)</li>
+  <li>Registros diarios (el recuento de cada día y la cifra objetivo de ese día)</li>
+  <li>Ajustes de la App (horas de silencio y si ya se envió hoy un aviso para cada meta) y registros relacionados con los anuncios (cuándo termina el periodo sin anuncios obtenido con un anuncio con recompensa)</li>
+</ul>
+<p>Esta información se guarda <b>solo en tu teléfono</b> y nunca se envía al desarrollador. Se elimina al desinstalar la App.</p>
+
+<h2>2. Copia de seguridad y restauración</h2>
+<ul>
+  <li><b>Archivos de copia de seguridad</b>: Cuando guardas o abres un archivo de copia de seguridad desde el menú «Copia de seguridad / restaurar» de la App, la App lee y escribe <b>solo los archivos que eliges</b> en el selector de archivos de Android.
+    Tú decides si guardas los archivos en otros servicios, como Google Drive; en ese caso, se aplica la política de privacidad de ese servicio.</li>
+  <li><b>Copia de seguridad automática de Android</b>: Si tienes activada la copia de seguridad de Google en tu teléfono, Android guarda los registros y ajustes de la App en la copia de seguridad de tu cuenta de Google para que puedas restaurarlos al cambiar de teléfono.
+    Esta copia la gestionan Android y Google, y el desarrollador no puede ver su contenido. Puedes desactivarla en los ajustes del teléfono.</li>
+</ul>
+
+<h2>3. Avisos de metas</h2>
+<p>Si activas «Recibir avisos» en una meta, la App comprueba en tu teléfono el ritmo de ese día aproximadamente cada 30 minutos y muestra un aviso cuando es necesario.
+Todas las comprobaciones se hacen en tu teléfono, y el contenido de los avisos nunca se envía al desarrollador ni a ningún otro servicio.</p>
+
+<h2>4. Publicidad (Google AdMob)</h2>
+<p>La App es gratuita y usa el servicio de publicidad de Google <b>AdMob</b> para mostrar anuncios.
+Para mostrar anuncios y medir su rendimiento, Google puede recopilar y tratar información como:</p>
+<ul>
+  <li>ID de publicidad (identificador de publicidad de Android)</li>
+  <li>Información del dispositivo (modelo, versión del sistema operativo, idioma) y dirección IP (que puede usarse para estimar la ubicación aproximada)</li>
+  <li>Información de interacción con los anuncios, como los anuncios vistos y tocados</li>
+</ul>
+<p>El desarrollador no recibe ni guarda esta información individual y solo ve estadísticas agregadas que proporciona AdMob (como el número de impresiones de anuncios).
+Tus metas y registros nunca se envían al servicio de publicidad.
+Para saber cómo trata Google la información, consulta:</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=es">Política de privacidad de Google</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo usa Google la información de sitios web o aplicaciones que utilizan sus servicios</a></li>
+</ul>
+
+<h2>5. Consentimiento para anuncios y tus opciones</h2>
+<ul>
+  <li>En las regiones donde la ley exige consentimiento (como el EEE y el Reino Unido), la App muestra un formulario de consentimiento (Google UMP) antes de mostrar anuncios. Puedes cambiar tu elección en cualquier momento desde el menú (⋮) de la parte superior derecha, en «Privacidad de anuncios».</li>
+  <li>Puedes restablecer o eliminar tu ID de publicidad y desactivar los anuncios personalizados en los ajustes del teléfono (por ejemplo, Ajustes &gt; Google &gt; Anuncios; los nombres de los menús pueden variar según el dispositivo).</li>
+  <li>Sin conexión a internet no se muestran anuncios, y todas las funciones de registro de la App funcionan sin conexión.</li>
+</ul>
+
+<h2>6. Permisos que usa la App</h2>
+<ul>
+  <li><b>Internet y estado de la red</b>: para cargar anuncios.</li>
+  <li><b>Notificaciones</b>: para mostrar avisos de las metas en las que activaste «Recibir avisos». La App pide permiso la primera vez que lo activas; todas las demás funciones se pueden usar aunque no lo permitas.</li>
+  <li><b>ID de publicidad</b>: lo usa el SDK de anuncios para mostrar y medir anuncios (ver el punto 4).</li>
+  <li><b>Trabajo en segundo plano (mantener activo y servicio en primer plano)</b>: lo usa el programador de tareas de Android (WorkManager) para comprobar los avisos de metas aunque la App esté cerrada.</li>
+</ul>
+<p>La App no accede a tu ubicación, contactos, cámara, micrófono ni fotos.</p>
+
+<h2>7. Menores</h2>
+<p>La App no está dirigida a menores de 13 años (o de la edad mínima que fije la ley de tu país) y no recopila a sabiendas información de menores.</p>
+
+<h2>8. Conservación y eliminación</h2>
+<p>Puedes borrar la información guardada en tu teléfono eliminando metas o reiniciando registros en la App, o borrarla toda desinstalando la App.
+Los archivos de copia de seguridad que crees se pueden borrar desde donde los guardaste.
+El desarrollador no conserva ninguna información tuya. La información que Google trata para la publicidad se gestiona según los documentos de Google indicados arriba.</p>
+
+<h2>9. Cambios en esta política</h2>
+<p>Si esta política cambia porque cambian las funciones de la App, la política actualizada se publicará en esta página con una nueva fecha de entrada en vigor.
+Esta política se ofrece en varios idiomas; si una traducción difiere de la versión en coreano, prevalece la versión en coreano.</p>
+
+<h2>10. Contacto</h2>
+<p>Para consultas sobre privacidad, escribe a:<br>
+Correo electrónico: <a href="mailto:gammamansoft@gmail.com">gammamansoft@gmail.com</a></p>
+</section>
+
+<hr>
+
+<!-- ===================== 繁體中文 ===================== -->
+<section id="zh-Hant" lang="zh-Hant">
+<h1>Kant's Day 隱私權政策</h1>
+<p class="meta">生效日期：2026年12月12日</p>
+<p class="lang"><a href="#ko">한국어</a> <a href="#en">English</a> <a href="#ja">日本語</a> <a href="#es">Español</a> <a href="#zh-Hant">繁體中文</a> <a href="#vi">Tiếng Việt</a></p>
+
+<p>本政策說明 Android 應用程式 <b>Kant's Day</b>（韓文名稱 칸트의 하루，以下稱「本應用程式」）會處理哪些資訊。
+本應用程式沒有註冊或登入功能，開發者也沒有經營任何收集使用者資訊的伺服器。</p>
+
+<h2>1. 本應用程式儲存在手機中的資訊</h2>
+<ul>
+  <li>使用者建立的目標（名稱、單位、目標數值、「以上」或「以下」的方向、清單順序、是否接收提醒）</li>
+  <li>每日紀錄（當天的計數和當天的目標數值）</li>
+  <li>應用程式設定（勿擾時段、各目標今天是否已發送提醒）以及與廣告相關的紀錄（透過獎勵廣告取得的「無廣告時間」何時結束）</li>
+</ul>
+<p>這些資訊<b>只儲存在使用者的手機中</b>，不會傳送給開發者。解除安裝本應用程式時會一併刪除。</p>
+
+<h2>2. 備份與還原</h2>
+<ul>
+  <li><b>備份檔案</b>：在本應用程式的「備份 / 還原」選單中建立或開啟備份檔案時，本應用程式只會讀寫<b>使用者在 Android 檔案選擇畫面中自行選擇的檔案</b>。
+    是否將檔案儲存到 Google 雲端硬碟等其他服務由使用者決定，此時適用該服務的隱私權政策。</li>
+  <li><b>Android 自動備份</b>：如果手機已開啟 Google 備份，Android 會將本應用程式的紀錄和設定一併儲存到使用者 Google 帳戶的備份中，以便更換手機時還原。
+    此備份由 Android 和 Google 管理，開發者無法查看其內容。你可以在手機設定中關閉此功能。</li>
+</ul>
+
+<h2>3. 目標提醒</h2>
+<p>使用者為目標開啟「接收提醒」後，本應用程式會在手機中大約每 30 分鐘檢查一次當天的進度，必要時顯示提醒。
+所有檢查都在手機中進行，提醒內容不會傳送給開發者或其他服務。</p>
+
+<h2>4. 廣告（Google AdMob）</h2>
+<p>本應用程式免費提供，並使用 Google 的廣告服務 <b>AdMob</b> 來顯示廣告。
+在顯示廣告及衡量廣告成效的過程中，Google 可能會收集及處理下列資訊：</p>
+<ul>
+  <li>廣告 ID（Android 廣告識別碼）</li>
+  <li>裝置資訊（機型、作業系統版本、語言設定等）和 IP 位址（可能用於推估大致位置）</li>
+  <li>廣告使用資訊，例如看過及點擊過的廣告</li>
+</ul>
+<p>開發者不會接收或儲存這些個別資訊，只會查看 AdMob 提供的彙整統計資料（例如廣告曝光次數）。
+目標和紀錄不會傳送給廣告服務。
+關於 Google 如何處理資訊，請參閱下列文件：</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW">Google 如何使用來自合作夥伴網站或應用程式的資訊</a></li>
+</ul>
+
+<h2>5. 廣告同意與你的選擇</h2>
+<ul>
+  <li>在法律要求取得同意的地區（例如歐洲經濟區和英國），本應用程式會在顯示廣告前顯示同意畫面（Google UMP）。你隨時可以在本應用程式右上角選單（⋮）的「廣告隱私設定」中變更你的選擇。</li>
+  <li>你可以在手機設定中重設或刪除廣告 ID，並關閉個人化廣告（例如：設定 &gt; Google &gt; 廣告，選單名稱可能因裝置而異）。</li>
+  <li>未連上網路時不會顯示廣告，本應用程式的所有紀錄功能在離線時都能使用。</li>
+</ul>
+
+<h2>6. 本應用程式使用的權限</h2>
+<ul>
+  <li><b>網際網路與網路狀態</b>：用於載入廣告。</li>
+  <li><b>通知</b>：用於顯示使用者已開啟「接收提醒」之目標的提醒。第一次開啟時會詢問是否允許，即使不允許，本應用程式的其他功能仍可照常使用。</li>
+  <li><b>廣告 ID</b>：由廣告 SDK 用於顯示及衡量廣告（見上方第 4 點）。</li>
+  <li><b>背景作業（喚醒鎖定與前景服務）</b>：由 Android 的工作排程功能（WorkManager）使用，以便在本應用程式關閉時也能檢查目標提醒。</li>
+</ul>
+<p>本應用程式不會存取你的位置、聯絡人、相機、麥克風或相片等。</p>
+
+<h2>7. 兒童</h2>
+<p>本應用程式並非以未滿 13 歲（或你所在國家法律規定之年齡）的兒童為對象，也不會刻意收集兒童的資訊。</p>
+
+<h2>8. 資訊的保存與刪除</h2>
+<p>儲存在手機中的資訊，可以在本應用程式中透過刪除目標或重設紀錄來清除，或解除安裝本應用程式以全部清除。
+使用者建立的備份檔案，可以在儲存的位置自行刪除。
+開發者不會另外保存使用者的任何資訊。Google 為廣告所處理的資訊，依上述 Google 文件管理。</p>
+
+<h2>9. 政策變更</h2>
+<p>如果因本應用程式的功能改變而修訂本政策，將在此頁面公布並更新上方的生效日期。
+本政策以多種語言提供；若翻譯版本與韓文版本的內容有出入，以韓文版本為準。</p>
+
+<h2>10. 聯絡方式</h2>
+<p>如有隱私權相關問題，請寄信至下列電子郵件地址：<br>
+電子郵件：<a href="mailto:gammamansoft@gmail.com">gammamansoft@gmail.com</a></p>
+</section>
+
+<hr>
+
+<!-- ===================== Tiếng Việt ===================== -->
+<section id="vi" lang="vi">
+<h1>Chính sách quyền riêng tư của Kant's Day</h1>
+<p class="meta">Ngày có hiệu lực: ngày 12 tháng 12 năm 2026</p>
+<p class="lang"><a href="#ko">한국어</a> <a href="#en">English</a> <a href="#ja">日本語</a> <a href="#es">Español</a> <a href="#zh-Hant">繁體中文</a> <a href="#vi">Tiếng Việt</a></p>
+
+<p>Chính sách này giải thích những thông tin mà ứng dụng Android <b>Kant's Day</b> (tên tiếng Hàn 칸트의 하루, sau đây gọi là "Ứng dụng") xử lý.
+Ứng dụng không có đăng ký hay đăng nhập, và nhà phát triển không vận hành máy chủ nào để thu thập thông tin người dùng.</p>
+
+<h2>1. Thông tin Ứng dụng lưu trên điện thoại của bạn</h2>
+<ul>
+  <li>Các mục tiêu bạn tạo (tên, đơn vị, con số mục tiêu, hướng "trở lên" / "trở xuống", thứ tự trong danh sách và có bật nhắc nhở hay không)</li>
+  <li>Bản ghi hằng ngày (số đếm của mỗi ngày và con số mục tiêu của ngày đó)</li>
+  <li>Cài đặt của Ứng dụng (khung giờ không làm phiền, và hôm nay đã gửi nhắc nhở cho từng mục tiêu hay chưa) cùng các bản ghi liên quan đến quảng cáo (thời điểm kết thúc khoảng thời gian không quảng cáo nhận được từ quảng cáo có tặng thưởng)</li>
+</ul>
+<p>Những thông tin này <b>chỉ được lưu trên điện thoại của bạn</b> và không bao giờ được gửi cho nhà phát triển. Chúng sẽ bị xóa khi bạn gỡ cài đặt Ứng dụng.</p>
+
+<h2>2. Sao lưu và khôi phục</h2>
+<ul>
+  <li><b>Tệp sao lưu</b>: Khi bạn tạo hoặc mở tệp sao lưu từ menu "Sao lưu / khôi phục" của Ứng dụng, Ứng dụng chỉ đọc và ghi <b>những tệp do bạn tự chọn</b> trong trình chọn tệp của Android.
+    Bạn quyết định có lưu tệp vào các dịch vụ khác như Google Drive hay không; khi đó, chính sách quyền riêng tư của dịch vụ đó sẽ được áp dụng.</li>
+  <li><b>Sao lưu tự động của Android</b>: Nếu bạn đã bật sao lưu Google trên điện thoại, Android sẽ lưu bản ghi và cài đặt của Ứng dụng vào bản sao lưu trong tài khoản Google của bạn để có thể khôi phục khi đổi điện thoại.
+    Bản sao lưu này do Android và Google quản lý, nhà phát triển không thể xem nội dung. Bạn có thể tắt tính năng này trong cài đặt điện thoại.</li>
+</ul>
+
+<h2>3. Nhắc nhở mục tiêu</h2>
+<p>Nếu bạn bật "Nhận nhắc nhở" cho một mục tiêu, Ứng dụng sẽ kiểm tra tiến độ trong ngày trên điện thoại của bạn khoảng 30 phút một lần và hiện nhắc nhở khi cần.
+Mọi việc kiểm tra đều diễn ra trên điện thoại của bạn, và nội dung nhắc nhở không bao giờ được gửi cho nhà phát triển hay bất kỳ dịch vụ nào khác.</p>
+
+<h2>4. Quảng cáo (Google AdMob)</h2>
+<p>Ứng dụng được cung cấp miễn phí và sử dụng dịch vụ quảng cáo <b>AdMob</b> của Google để hiển thị quảng cáo.
+Để hiển thị quảng cáo và đo lường hiệu quả, Google có thể thu thập và xử lý các thông tin như:</p>
+<ul>
+  <li>Mã nhận dạng quảng cáo (ID quảng cáo của Android)</li>
+  <li>Thông tin thiết bị (kiểu máy, phiên bản hệ điều hành, ngôn ngữ) và địa chỉ IP (có thể được dùng để ước đoán vị trí gần đúng)</li>
+  <li>Thông tin tương tác với quảng cáo, chẳng hạn như quảng cáo đã xem và đã nhấn</li>
+</ul>
+<p>Nhà phát triển không nhận hay lưu trữ những thông tin cá nhân riêng lẻ này, mà chỉ xem số liệu thống kê tổng hợp do AdMob cung cấp (chẳng hạn như số lần hiển thị quảng cáo).
+Mục tiêu và bản ghi của bạn không bao giờ được gửi cho dịch vụ quảng cáo.
+Để biết cách Google xử lý thông tin, vui lòng xem:</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google</a></li>
+</ul>
+
+<h2>5. Đồng ý quảng cáo và lựa chọn của bạn</h2>
+<ul>
+  <li>Ở những khu vực mà luật pháp yêu cầu sự đồng ý (như Khu vực Kinh tế Châu Âu và Vương quốc Anh), Ứng dụng sẽ hiện biểu mẫu xin đồng ý (Google UMP) trước khi hiển thị quảng cáo. Bạn có thể thay đổi lựa chọn bất cứ lúc nào trong menu (⋮) ở góc trên bên phải, mục "Quyền riêng tư quảng cáo".</li>
+  <li>Bạn có thể đặt lại hoặc xóa ID quảng cáo và tắt quảng cáo được cá nhân hóa trong cài đặt điện thoại (ví dụ: Cài đặt &gt; Google &gt; Quảng cáo; tên menu có thể khác nhau tùy thiết bị).</li>
+  <li>Khi không có kết nối internet thì quảng cáo không hiển thị, và mọi tính năng ghi chép của Ứng dụng đều dùng được khi ngoại tuyến.</li>
+</ul>
+
+<h2>6. Các quyền Ứng dụng sử dụng</h2>
+<ul>
+  <li><b>Internet và trạng thái mạng</b>: để tải quảng cáo.</li>
+  <li><b>Thông báo</b>: để hiện nhắc nhở cho những mục tiêu bạn đã bật "Nhận nhắc nhở". Ứng dụng sẽ hỏi quyền ở lần đầu bạn bật; dù không cho phép, các tính năng khác vẫn dùng được bình thường.</li>
+  <li><b>ID quảng cáo</b>: được SDK quảng cáo dùng để hiển thị và đo lường quảng cáo (xem mục 4).</li>
+  <li><b>Tác vụ chạy nền (giữ thiết bị hoạt động và dịch vụ trên nền trước)</b>: được tính năng lên lịch tác vụ của Android (WorkManager) dùng để kiểm tra nhắc nhở mục tiêu ngay cả khi Ứng dụng đã đóng.</li>
+</ul>
+<p>Ứng dụng không truy cập vị trí, danh bạ, máy ảnh, micrô hay ảnh của bạn.</p>
+
+<h2>7. Trẻ em</h2>
+<p>Ứng dụng không hướng đến trẻ em dưới 13 tuổi (hoặc dưới độ tuổi tối thiểu theo luật pháp nước bạn) và không cố ý thu thập thông tin của trẻ em.</p>
+
+<h2>8. Lưu giữ và xóa thông tin</h2>
+<p>Bạn có thể xóa thông tin lưu trên điện thoại bằng cách xóa mục tiêu hoặc đặt lại bản ghi trong Ứng dụng, hoặc xóa toàn bộ bằng cách gỡ cài đặt Ứng dụng.
+Các tệp sao lưu bạn tạo có thể được xóa trực tiếp tại nơi bạn đã lưu.
+Nhà phát triển không lưu giữ bất kỳ thông tin nào của bạn. Thông tin mà Google xử lý cho mục đích quảng cáo được quản lý theo các tài liệu của Google nêu trên.</p>
+
+<h2>9. Thay đổi chính sách</h2>
+<p>Nếu chính sách này thay đổi do tính năng của Ứng dụng thay đổi, chính sách cập nhật sẽ được đăng trên trang này kèm ngày có hiệu lực mới.
+Chính sách này được cung cấp bằng nhiều ngôn ngữ; nếu bản dịch khác với bản tiếng Hàn, bản tiếng Hàn sẽ được ưu tiên áp dụng.</p>
+
+<h2>10. Liên hệ</h2>
+<p>Nếu có câu hỏi về quyền riêng tư, vui lòng gửi email đến:<br>
 Email: <a href="mailto:gammamansoft@gmail.com">gammamansoft@gmail.com</a></p>
 </section>
 

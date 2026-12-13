@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://gammamansoft.github.io/develop/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://gammamansoft.github.io/oxstudy/</loc>
@@ -324,5 +324,71 @@
   <url>
     <loc>https://gammamansoft.github.io/oxstudy/es/decks/historia-america-latina/</loc>
     <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gammamansoft.github.io/kantsday/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gammamansoft.github.io/kantsday/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gammamansoft.github.io/kantsday/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gammamansoft.github.io/kantsday/ja/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://gammamansoft.github.io/kantsday/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gammamansoft.github.io/kantsday/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://gammamansoft.github.io/kantsday/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gammamansoft.github.io/kantsday/"/>
+  </url>
+  <url>
+    <loc>https://gammamansoft.github.io/kantsday/ko/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gammamansoft.github.io/kantsday/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gammamansoft.github.io/kantsday/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gammamansoft.github.io/kantsday/ja/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://gammamansoft.github.io/kantsday/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gammamansoft.github.io/kantsday/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://gammamansoft.github.io/kantsday/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gammamansoft.github.io/kantsday/"/>
+  </url>
+  <url>
+    <loc>https://gammamansoft.github.io/kantsday/ja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gammamansoft.github.io/kantsday/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gammamansoft.github.io/kantsday/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gammamansoft.github.io/kantsday/ja/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://gammamansoft.github.io/kantsday/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gammamansoft.github.io/kantsday/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://gammamansoft.github.io/kantsday/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gammamansoft.github.io/kantsday/"/>
+  </url>
+  <url>
+    <loc>https://gammamansoft.github.io/kantsday/vi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gammamansoft.github.io/kantsday/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gammamansoft.github.io/kantsday/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gammamansoft.github.io/kantsday/ja/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://gammamansoft.github.io/kantsday/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gammamansoft.github.io/kantsday/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://gammamansoft.github.io/kantsday/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gammamansoft.github.io/kantsday/"/>
+  </url>
+  <url>
+    <loc>https://gammamansoft.github.io/kantsday/es/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gammamansoft.github.io/kantsday/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gammamansoft.github.io/kantsday/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gammamansoft.github.io/kantsday/ja/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://gammamansoft.github.io/kantsday/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gammamansoft.github.io/kantsday/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://gammamansoft.github.io/kantsday/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gammamansoft.github.io/kantsday/"/>
+  </url>
+  <url>
+    <loc>https://gammamansoft.github.io/kantsday/zh-TW/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gammamansoft.github.io/kantsday/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gammamansoft.github.io/kantsday/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gammamansoft.github.io/kantsday/ja/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://gammamansoft.github.io/kantsday/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gammamansoft.github.io/kantsday/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://gammamansoft.github.io/kantsday/zh-TW/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gammamansoft.github.io/kantsday/"/>
   </url>
 </urlset>
